@@ -90,6 +90,31 @@ export const tools: Tool[] = [
         ]
     },
     {
+        "name": "WebGPU storm clouds",
+        "description": "A WebGPU library for drawing clouds and lightning. Pause a strike in the demo and read the WGSL that draws each fork. Contains flashes.",
+        "image": "/images/tools/webgpu-storm-clouds.png",
+        "type": "Library",
+        "isOpenSource": true,
+        "categories": [
+            "Creative Coding",
+            "Real-time 3D"
+        ],
+        "stacks": [
+            "WebGPU",
+            "Shaders"
+        ],
+        "links": [
+            {
+                "title": "Demo",
+                "url": "https://anriku-ventures.github.io/webgpu-storm-clouds/"
+            },
+            {
+                "title": "GitHub",
+                "url": "https://github.com/anriku-ventures/webgpu-storm-clouds"
+            }
+        ]
+    },
+    {
         "name": "p5.js",
         "description": "A JavaScript library for creative coding, making coding accessible for artists, designers, educators, and beginners.",
         "image": "/images/tools/p5-js.webp",
