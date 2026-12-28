@@ -1,6 +1,7 @@
 import { Tool } from "@/lib/db";
 
 export const tools: Tool[] = [
+    {"name": "LobbyClip", "description": "Turns two photos into short AI duo videos of friends, couples or pets. Paid credits from $4.99; limited Google-sign-in trial.", "image": "", "type": "Tool", "isOpenSource": false, "categories": ["AI & Generative"], "stacks": ["GenAI", "Video", "No-Code"], "featured": false, "links": [{"title": "Website", "url": "https://www.lobbyclip.com/"}, {"title": "Pricing", "url": "https://www.lobbyclip.com/pricing"}]},
     {
         "name": "Three.js",
         "description": "The standard 3D library for the web, enabling complex 3D scenes and animations via WebGL.",
